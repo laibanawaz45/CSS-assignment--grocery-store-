@@ -5,25 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grocery Store</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 <body>
     <div class="container">
+        <!-- toggle btn -->
+             <input type="checkbox" id="toggle-btn">
+
+
+
         <div class="header">
-            <div class="img-1"> <img src="photos/1-pic-removebg-preview.png" alt="icon"></div> 
-           <div class="icon">Icon</div>
-        <div class="fresh">Fresh</div>
-        <div class="home">Home</div>
-        <div class="catalog">Catalog</div>
-        <div class="shop">Shop</div>
-        <div class="contact">Contact</div>
-        <input type="text" value="search">
-        <div class="trolly">Trolly</div>
-        <button>Sign Up</button>
+             <label for="toggle-btn" class="close">
+               <i class="fa-solid fa-x"></i>
+             </label>
+            
+
+                <div class="icon"><img src="photos/1-pic-removebg-preview.png" alt="icon"></div>
+             <div class="fresh">Fresh</div>
+             <div class="home">Home</div>
+             <div class="catalog">Catalog</div>
+             <div class="shop">Shop</div>
+             <div class="contact">Contact</div>
+             <input type="text" value="search" class="search">
+             <div class="trolly"><i class="fa-solid fa-cart-shopping"></i></div>
+             <button>Sign Up</button>
+           
         </div>
         <div class="box-1">
+          <label for="toggle-btn" class="open">
+            <i class="fa-solid fa-list"></i>
+          </label>
+
+
+
             <div class="box1-left">
+                <div><p><img src="photos/3182986.png" alt="">Free Shipping Fee</p></div>
                 <div class="box1-text1">Make healthy  </div>
-            <div class="box1-text2">life with fresh</div>
+            <div class="box1-text2">life with  <div class="fresh-orange">fresh</div></div>
             <div class="box1-text3"> grocery </div>
             <div class="box1-text4">Get the best quality and most delicious grocery foods in </div>
             <div class="box1-text5">the world, you can get get them all use our website</div>
@@ -37,16 +55,18 @@
          <div>Top Catagories</div>
         </div>
         <div class="cards">
-            <div class="box1-card1">
-                <div class="pic-3"><img src="photos/pic-3-removebg-preview.png" alt=""></div>
-                <div class="browse">Browse All</div>
-                <div class="browse-2">240(Items)</div>
-        </div>
-            <div class="box1-card2">
-                <div class="pic-4"><img src="photos/pic-4.jpg" alt=""></div>
-                <div class="vegitable">Vegitables</div>
-                <div class="vegitable-2">140(Items)</div>
-        </div>
+
+        <div class="box1-card1">
+                    <div class="pic-3"><img src="photos/pic-3-removebg-preview.png" alt=""></div>
+                    <div class="browse">Browse All</div>
+                    <div class="browse-2">240(Items)</div>
+            </div>
+                <div class="box1-card2">
+                    <div class="pic-4"><img src="photos/pic-4.jpg" alt=""></div>
+                    <div class="vegitable">Vegitables</div>
+                    <div class="vegitable-2">140(Items)</div>
+            </div>
+
             <div class="box1-card3">
                 <div class="pic-5"><img src="photos/Untitled design (1).png" alt=""></div>
                 <div class="meat">Meat</div>
@@ -57,6 +77,10 @@
                  <div class="friut">Friuts</div>
                  <div class="fruit">45()Items</div>
             </div>
+
+
+            
+        </div> 
             
         </div>
         <div class="box-2">
@@ -64,7 +88,7 @@
                 <div class="food-basket"><img src="photos/food basket.png" alt=""></div>
             </div>
             <div class="right">
-                <div class="box2-text1">Shocase</div>
+                <div class="box2-text1">Showcase</div>
                 <div class="box2-text2">Best quality grocery </div>
                 <div class="box2-text3">just for you.</div>
                 <div class="box2-text4">We prioritize quality in each of our grocery.</div>
@@ -81,13 +105,13 @@
           <div class="box3-left">
             <ul class="box3-ul">
                 <li class="box3-text1">FEATURE</li>
-                <li class="box3-text2">Whu should you use</li>
+                <li class="box3-text2">Why should you use</li>
                 <li class="box3-text3">our servise?</li>
                 <li class="box3-text4">We always use the best and fastest</li>
                 <li class="box3-text4">service for all our costumer.</li>
-                <li><input type="text" value="We provide the fastest service"></li>
-                <li><input type="text" value="NO additional fees for orders"></li>
-                <li><input type="text" value="Fast and reliable delivery"></li>
+                <li class="box3-text5">We provide the fastest service</li>
+                <li class="box3-text6">NO additional fees for orders</li>
+                <li class="box3-text7">Fast and reliable delivery</li>
             </ul> 
         </div>
           <div class="box3-right">
@@ -100,6 +124,10 @@
                     <li class="box4-text1">OUR ITEMS</li>
                     <li class="box4-text2">Always healthy grocery</li>
                     <li class="box4-text2">in our grocery shop.</li>
+                    <div class="arrow">
+                        <i class="fa-solid fa-arrow-left "></i>
+                        <i class="fa-solid fa-arrow-right "></i>
+                    </div>
                 </ul>
             </div>
             <div class="box4-cards">
@@ -135,7 +163,7 @@
                     <div class="box5-text2">35 % OFF</div>
                     <div class="box5-text3">free on all your,order free shipping and</div>
                     <div class="box5-text4">30-days money back guarantee </div>
-                    <input type="text" value="Shop Now">
+                    <div class="box5-text5">Shop Now</div>
                 </div>
             </div>
            </div>
@@ -145,13 +173,13 @@
                 <div class="box6-text1">FAQ</div>
                 <div class="box6-text2">Find the answer to</div>
                 <div class="box6-text3">Your confussion</div>
-                <div class="box-7">
+                   <div class="box-7"> 
                     <div class="box7-text1">How to chat with courier</div><hr>
                     <div class="box7-text2">How costomers can send courier messages so </div>
                     <div class="box7-text3">You can make sure your order is correct</div>
-                </div>
-                <div class="box6-text4"><input type="text" value="how to track an order and make sure its shipped "></div>
-                <div class="box6-text5"><input type="text" value="lorem ipsum dolor sit amet"></div>
+                 </div> 
+                <div class="box6-text4">how to track an order and make sure its shipped </div>
+                <div class="box6-text5">lorem ipsum dolor sit amet</div>
                 
             </div>
            </div>
@@ -164,7 +192,16 @@
                  </div>
            </div>
            <div class="box-10">
-            <div class="roe-1">picutre</div>
+            <div class="row-1">
+               <div class="fotter-picture"><img src="photos/1-pic-removebg-preview.png" alt="">Fresh</div>
+               <div class="social">
+
+                   <i class="fa-brands fa-facebook-f"></i>
+                   <i class="fa-brands fa-instagram"></i>
+                   <i class="fa-brands fa-twitter"></i>
+                   <i class="fa-brands fa-github"></i>
+               </div>
+            </div>
             <div class="row-2">
                 <div class="row2-text1">Our servies</div>
                 <div class="row2-text2">Pricing</div>

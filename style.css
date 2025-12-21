@@ -294,8 +294,9 @@ li{
     
 }
 .box3-text5,.box3-text6,.box3-text7{
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
-    width: 50%;
+     /* box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px; */
+    width: 50%; 
+    border: 1px solid black;
 }
 .pic-7 > img{
     width: 100%;
@@ -348,7 +349,7 @@ li{
 }
 .box4-card1{
     text-align: center;
-    height: 220px;
+    height: 250px;
     width: 20%;
     box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
     gap: 10px;
@@ -375,7 +376,7 @@ li{
 }
 .box4-card2{
     text-align: center;
-    height: 220px;
+    height: 250px;
     width: 20%;
     box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
     
@@ -386,7 +387,7 @@ li{
     height: 150px;
 }
 .box4-card3{
-    height: 220px;
+    height: 250px;
     width: 20%;
     box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
    text-align: center;
@@ -397,7 +398,7 @@ li{
 }
 .box4-card4{
     text-align: center;
-    height: 220px;
+    height: 250px;
     width: 20%;
     box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
 }
